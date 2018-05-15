@@ -1,3 +1,5 @@
+![Browserstack Logo](https://www.browserstack.com/images/layout/browserstack-logo-600x315.png)
+
 We're very grateful for BrowserStack's generous support of the open source community. BrowserStack offers free accounts to over a thousand open source projects, empowering organizations like Kcdev to test their projects across a vast array of different device and browser configurations.
 
 ## What is BrowserStack?
@@ -23,6 +25,3 @@ Screenshot Browser Responsive dan BrowserStack memungkinkan kita dengan cepat me
 
 ## Pelajari Lebih Lanjut tentang BrowserStack
 Anda dapat mempelajari lebih lanjut tentang BrowserStack di situs web mereka: https://browserstack.com
-
-![Browserstack Logo](https://camo.githubusercontent.com/42519bdd
-81645a575919672d19c6291696219fbf/68747470733a2f2f692e696d6775722e636f6d2f6a61674e33384a2e706e67)
